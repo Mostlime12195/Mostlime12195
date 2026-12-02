@@ -9,7 +9,7 @@
 <p>
   Most of my ML work lives on
   <a href="https://huggingface.co/MostLime">HuggingFace</a>.
-  I write about my cool stuff on <a href="https://mostlime.pages.dev/blog">my blog</a>.
+  I write about my cool stuff on <a href="https://mostli.me/blog">my blog</a>.
 </p>
 
 ---
